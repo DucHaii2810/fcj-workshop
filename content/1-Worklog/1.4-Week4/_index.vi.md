@@ -7,24 +7,27 @@ pre: " <b> 1.4 </b> "
 ---
 ### Mục tiêu tuần 4:
 
-- Thực hành sâu với Lambda, API Gateway, CloudWatch và DynamoDB.
-- Xây dựng một API serverless nhỏ hoàn chỉnh từ đầu đến cuối.
-- Tìm hiểu cân bằng tải và Auto Scaling để so sánh với hướng serverless.
+- Nắm chắc cách Lambda, API Gateway, DynamoDB và CloudWatch phối hợp với nhau.
+- Tự xây một API serverless nhỏ chạy được từ đầu đến cuối.
+- Hiểu cách giám sát và nhận cảnh báo khi hệ thống gặp lỗi.
+- So sánh serverless với cách mở rộng truyền thống bằng load balancer.
 
-### Các công việc cần triển khai trong tuần này:
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
-| --- | --------- | ------------ | --------------- | -------------- |
-| 2 | Tìm hiểu kỹ Lambda: runtime Python, handler, biến môi trường, memory và timeout. Thực hành đọc log của Lambda. | 05/10/2026 | 05/10/2026 | AWS Docs: Lambda |
-| 3 | So sánh REST API và HTTP API trong API Gateway. Tạo HTTP API tích hợp Lambda, tim hiểu route, stage và CORS. | 06/10/2026 | 06/10/2026 | AWS Docs: API Gateway |
-| 4 | Tạo bảng DynamoDB, thực hành put, get, scan, query bằng console và boto3. Gắn quyền tối thiểu cho Lambda khi truy cập DynamoDB. | 07/10/2026 | 07/10/2026 | AWS Docs: DynamoDB |
-| 5 | Tìm hiểu CloudWatch: log group, thời gian lưu log, metric Invocations/Errors/Duration. Tạo alarm cho lỗi Lambda và gửi thông báo qua SNS email. | 08/10/2026 | 08/10/2026 | AWS Docs: CloudWatch |
-| 6 | Làm lab nhỏ Lambda + API Gateway + DynamoDB, test bằng curl rồi dọn tài nguyên. Tìm hiểu ELB và EC2 Auto Scaling ở mức khái niệm để so sánh với kiến trúc serverless. | 09/10/2026 | 09/10/2026 | AWS Docs: Elastic Load Balancing |
+### Các công việc thực hiện trong tuần:
+
+| Ngày | Công việc | Bắt đầu | Hoàn thành | Tài liệu tham khảo |
+| --- | --------- | ------- | ---------- | ------------------ |
+| 2 | - Tìm hiểu Lambda: handler, event/context, runtime Python, biến môi trường, memory, timeout và hiện tượng cold start. <br> - Viết hàm nhận dữ liệu JSON và trả kết quả; thử thay đổi memory và timeout để xem ảnh hưởng đến thời gian chạy. | 05/10/2026 | 05/10/2026 | Tài liệu AWS – Lambda Developer Guide |
+| 3 | - Tạo bảng DynamoDB nhỏ, thao tác put, get, query, scan trên console và bằng boto3. <br> - Tìm hiểu vì sao scan tốn kém hơn query và cách chọn partition key hợp lý. <br> - Tạo IAM role cho Lambda chỉ có quyền trên đúng bảng này. | 06/10/2026 | 06/10/2026 | Tài liệu AWS – DynamoDB Developer Guide |
+| 4 | - So sánh REST API và HTTP API về tính năng và giá, chọn HTTP API cho bài lab. <br> - Tạo route tích hợp Lambda, deploy stage; hiểu CORS và vì sao trình duyệt chặn một số request. <br> - Gọi thử route bằng curl và đối chiếu kết quả. | 07/10/2026 | 07/10/2026 | Tài liệu AWS – API Gateway Developer Guide |
+| 5 | - Xem log group của Lambda, đặt thời gian lưu log và đọc các metric Invocations, Errors, Duration, Throttles. <br> - Tạo alarm theo số lỗi Lambda, gửi thông báo qua SNS email; chủ động gây lỗi để kiểm tra cảnh báo hoạt động. | 08/10/2026 | 08/10/2026 | Tài liệu AWS – CloudWatch User Guide |
+| 6 | - Ghép Lambda, API Gateway và DynamoDB thành một lab hoàn chỉnh: POST để lưu dữ liệu, GET để đọc lại. <br> - Đọc tài liệu về Elastic Load Balancing và EC2 Auto Scaling để hiểu cách mở rộng truyền thống, so sánh với serverless. <br> - Dọn toàn bộ tài nguyên của tuần. | 09/10/2026 | 09/10/2026 | Tài liệu AWS – Elastic Load Balancing |
+
 
 ### Kết quả đạt được tuần 4:
 
-- Cấu hình được Lambda với biến môi trường, memory, timeout và đọc được log.
-- Tạo HTTP API tích hợp Lambda, hiễu route, stage, CORS.
-- Đọc/ghi dữ liệu DynamoDB bằng boto3 với quyền tối thiểu.
-- Tạo được CloudWatch alarm và nhận cảnh báo qua email.
-- Hoàn thành lab API serverless, hiểu sự khác nhau giữa serverless và mô hình EC2 + load balancer.
+- Hiểu cách cấu hình Lambda (memory, timeout, biến môi trường) và ảnh hưởng của chúng.
+- Tạo được HTTP API tích hợp Lambda, hiểu route, stage và CORS.
+- Đọc/ghi DynamoDB bằng boto3 với quyền tối thiểu, biết khác biệt giữa query và scan.
+- Thiết lập alarm CloudWatch và nhận được cảnh báo qua email khi có lỗi.
+- Hoàn thành lab API serverless và hiểu khi nào serverless phù hợp hơn load balancer + EC2.

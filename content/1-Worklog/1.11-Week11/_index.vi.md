@@ -7,22 +7,25 @@ pre: " <b> 1.11. </b> "
 ---
 ### Mục tiêu tuần 11:
 
-- Tìm hiểu các hướng cải tiến về bảo mật, truy xuất dữ liệu và giám sát.
+- Hoàn thiện Proposal và Workshop với sơ đồ kiến trúc, lý do chọn dịch vụ và bản ước tính chi phí.
+- Tìm hiểu các hướng cải tiến về bảo mật, truy xuất dữ liệu và giám sát cho hệ thống.
 - Rà soát lần cuối và hoàn tất các sản phẩm của kỳ thực tập.
 
-### Các công việc cần triển khai trong tuần này:
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
-| --- | --------- | ------------ | --------------- | -------------- |
-| 2 | Cập nhật Proposal: thêm sơ đồ kiến trúc, bảng dịch vụ kèm lý do và bảng rủi ro chi tiết hơn. Thêm bảng ước tính từ Pricing Calculator và sửa lại cách diễn đạt về chi phí. | 23/11/2026 | 23/11/2026 | AWS Pricing Calculator |
-| 3 | Cập nhật Workshop: thêm phần đối chiếu Well-Architected, tối ưu chi phí và bằng chứng CloudWatch. Chạy lại các bước để chắc chắn làm theo được, sửa chỗ chưa nhất quán. | 24/11/2026 | 24/11/2026 | AWS Docs: Well-Architected Framework |  
-| 4 | Tìm hiểu Amazon Bedrock và Knowledge Bases so với truy xuất theo từ khóa. Tìm hiểu VPC endpoint cho DynamoDB, CloudWatch dashboard và SNS email alert. Viết phần hướng phát triển trong Workshop. | 25/11/2026 | 25/11/2026 | AWS Docs: Amazon Bedrock |
-| 5 | Tìm hiểu Systems Manager Parameter Store (SecureString) để lưu Groq API key. Tìm hiểu API key, usage plan và giới hạn CORS theo domain website. Tìm hiểu Amazon Bedrock và Knowledge Bases so với truy theo từ khóa. Tìm hiểu VPC endpoint cho DynamoDB, CloudWatch dashboard và SNS email alert. Viết phần hướng phát triển trong Workshop. | 26/11/2026 | 26/11/2026 | AWS Docs: Systems Manager Parameter Store | 
-| 6 | Kiểm tra checklist: điểm danh, sự kiện có ảnh check-in và worklog. Nhờ mentor xem lại Proposal và Workshop, rà soát lần cuối toàn bộ sản phẩm. Kiểm tra Billing và Free Tier để chắc chắn không còn tài nguyên đang chạy. | 27/11/2026 | 27/11/2026 | AWS Docs: Cost Explorer và Billing |
+### Các công việc thực hiện trong tuần:
+
+| Ngày | Công việc | Bắt đầu | Hoàn thành | Tài liệu tham khảo |
+| --- | --------- | ------- | ---------- | ------------------ |
+| 2 | - Cập nhật Proposal: bổ sung sơ đồ kiến trúc mới nhất, bảng dịch vụ kèm lý do chọn và bảng rủi ro chi tiết hơn. <br> - Thêm bản ước tính từ AWS Pricing Calculator và chỉnh lại các câu nói về chi phí cho khớp với số liệu. | 23/11/2026 | 23/11/2026 | AWS Pricing Calculator |
+| 3 | - Cập nhật Workshop: thêm phần đối chiếu Well-Architected và tối ưu chi phí, đính kèm ảnh log, metric, alarm CloudWatch làm bằng chứng. <br> - Làm lại các bước từ đầu để chắc chắn người khác tái hiện được, sửa chỗ chưa thống nhất như Region và tên resource. | 24/11/2026 | 24/11/2026 | AWS Well-Architected Framework |
+| 4 | - Tìm hiểu Amazon Bedrock Knowledge Bases so với cách truy xuất theo từ khóa đang dùng: ưu nhược điểm và chi phí. <br> - Tìm hiểu VPC endpoint cho DynamoDB và CloudWatch dashboard gom các metric chính; viết mục hướng phát triển cho Workshop. | 25/11/2026 | 25/11/2026 | Tài liệu AWS – Amazon Bedrock |
+| 5 | - Tìm hiểu cách lưu Groq API key an toàn hơn biến môi trường bằng Systems Manager Parameter Store (SecureString) hoặc Secrets Manager. <br> - Tìm hiểu API key, usage plan của API Gateway và cách siết CORS theo domain website; ghi các điểm này vào phần bảo mật của Workshop. | 26/11/2026 | 26/11/2026 | Tài liệu AWS – Systems Manager Parameter Store |
+| 6 | - Đối chiếu checklist cuối kỳ: điểm danh, ảnh check-in các sự kiện và worklog đủ các tuần. <br> - Kiểm tra Billing và Free Tier để xác nhận không còn tài nguyên đang chạy. | 27/11/2026 | 27/11/2026 | Tài liệu AWS – Billing và Cost Management |
+
 
 ### Kết quả đạt được tuần 11:
 
-- Hiểu cách bảo vệ secret và giới hạn truy cập vào API.
-- Nắm các hướng cải thiện truy xuất dữ liệu và giám sát cho hệ thống.
-- Hoàn tất rà soát cuối với mentor và nộp đầy đủ sản phẩm của kỳ thực tập.
+- Hoàn thiện Proposal với sơ đồ, lý do chọn dịch vụ, bảng rủi ro và ước tính chi phí.
+- Hoàn thiện Workshop có đối chiếu Well-Architected, tối ưu chi phí và bằng chứng CloudWatch, các bước tái hiện được.
+- Nắm các hướng cải tiến: lưu secret an toàn, giới hạn truy cập API, truy xuất bằng Knowledge Bases, giám sát bằng dashboard.
 - Xác nhận không còn tài nguyên chạy và không phát sinh chi phí.

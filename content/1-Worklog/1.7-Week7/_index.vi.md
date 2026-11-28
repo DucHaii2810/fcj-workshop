@@ -7,21 +7,25 @@ pre: " <b> 1.7 </b> "
 ---
 ### Mục tiêu tuần 7:
 
-- Xây dựng cơ sở tri thức pháp lý trên DynamoDB.
-- Cấu hình IAM theo nguyên tắc đặc quyền tối thiểu cho Lambda.
+- Chuẩn bị nội dung pháp lý chính xác cho cơ sở tri thức.
+- Xây dựng bảng DynamoDB và nạp dữ liệu bằng script.
+- Cấu hình IAM đặc quyền tối thiểu cho Lambda và kiểm chứng quyền.
 
-### Các công việc cần triển khai trong tuần này:
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
-| --- | --------- | ------------ | --------------- | -------------- |
-| 2 | Kiểm tra cảnh báo Budget và mức sử dụng Free Tier. Chốt Region dùng chung cho toàn bộ tài nguyên. Tạo bảng LegalArticles ở chế độ on-demand để tránh phát sinh chi phí ngoài muốn. | 26/10/2026 | 26/10/2026 | AWS Docs: DynamoDB |
-| 3 | Tóm tắt nội dung các điều luật đã chọn và gắn từ khóa. Đối chiếu nội dung với văn bản chính thức. | 27/10/2026 | 27/10/2026 |  |
-| 4 | Viết script seed bằng boto3 batch_writer và nạp dữ liệu. Kiểm tra lại dữ liệu bằng Explore table items. | 28/10/2026 | 28/10/2026 | AWS Docs: DynamoDB |
-| 5 | Tạo IAM policy chỉ đọc bảng LegalArticles kèm quyền ghi log CloudWatch. Tạo execution role legal-ai-chat-role cho Lambda và gắn policy. | 29/10/2026 | 29/10/2026 | AWS Docs: IAM |
-| 6 | Kiểm tra đọc bảng bằng AWS CLI/boto3, thử thao tác ghi để xác nhận bị từ chối. Rà soát lại quyền và bỏ những quyền không cần thiết. | 30/10/2026 | 30/10/2026 | AWS Docs: IAM |
+### Các công việc thực hiện trong tuần:
+
+| Ngày | Công việc | Bắt đầu | Hoàn thành | Tài liệu tham khảo |
+| --- | --------- | ------- | ---------- | ------------------ |
+| 2 | - Rà soát Budget và mức dùng Free Tier, thống nhất Region chung của nhóm. <br> - Soạn nội dung các điều luật: tóm tắt ngắn gọn, giữ đúng ý và tách theo từng điều; đối chiếu với văn bản gốc. | 26/10/2026 | 26/10/2026 | Tài liệu AWS – DynamoDB Developer Guide |
+| 3 | - Gắn từ khóa cho từng điều, gồm cả cách nói đời thường như “đồng ý”, “quảng cáo”, “lộ dữ liệu”. <br> - Tạo bảng LegalArticles ở chế độ on-demand để tránh trả phí dự phòng không cần thiết. | 27/10/2026 | 27/10/2026 | Tài liệu AWS – DynamoDB Developer Guide |
+| 4 | - Viết script Python dùng boto3 nạp dữ liệu từ file JSON vào bảng, chạy và kiểm tra bằng Explore table items. <br> - Chạy lại script lần hai để chắc chắn dữ liệu ghi đè đúng và không bị trùng. | 28/10/2026 | 28/10/2026 | Tài liệu AWS – DynamoDB Developer Guide |
+| 5 | - Thiết kế policy cho Lambda: chỉ GetItem, Query, Scan trên bảng LegalArticles và quyền ghi log CloudWatch. <br> - Tạo role legal-ai-chat-role, gắn policy và kiểm tra bằng IAM Policy Simulator. | 29/10/2026 | 29/10/2026 | Tài liệu AWS – IAM User Guide |
+| 6 | - Dùng AWS CLI để đọc bảng; thử thao tác ghi, xóa và xác nhận bị từ chối. <br> - Bỏ các quyền thừa, ghi lại tên resource chuẩn để cả nhóm dùng thống nhất. | 30/10/2026 | 30/10/2026 | Tài liệu AWS – IAM User Guide |
+
 
 ### Kết quả đạt được tuần 7:
 
-- Tạo bảng LegalArticles và nạp dữ liệu điều luật bằng script seed.
-- Dữ liệu đã được đối chiếu với văn bản chính thức.
-- Tạo IAM policy và role đặc quyền tối thiểu, xác nhận quyền ghi bị từ chối.
+- Soạn và đối chiếu xong nội dung các điều luật với văn bản gốc.
+- Tạo bảng LegalArticles (on-demand) và nạp dữ liệu bằng script có thể chạy lại an toàn.
+- Tạo IAM policy và role đặc quyền tối thiểu cho Lambda.
+- Xác nhận bằng thực nghiệm rằng Lambda chỉ đọc được dữ liệu, thao tác ghi bị từ chối.

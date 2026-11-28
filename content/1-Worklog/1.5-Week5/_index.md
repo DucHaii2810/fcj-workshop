@@ -7,23 +7,25 @@ pre: " <b> 1.5 </b> "
 ---
 ### Week 5 Objectives:
 
-- Choose a workshop topic and define the project scope.
-- Select appropriate AWS architecture and services fitting Free Tier costs.
-- Write the first draft of the Proposal.
+- Finalize the workshop project topic and scope with the team.
+- Choose an architecture and AWS services that fit the Free Tier budget, with clear reasons.
+- Complete the first draft of the Proposal.
 
-### Tasks to be implemented this week:
 
-| Day | Task | Start Date | Completion Date | Reference Source |
-| --- | --------- | ------------ | --------------- | -------------- |
-| 2 | Re-read Workshop and Proposal requirements. Propose a topic with the team: legal and security AI assistant under Decree 13/2023/ND-CP. Define scope and target users. | 12/10/2026 | 12/10/2026 |  |
-| 3 | Learn about RAG, compare Amazon Bedrock with external APIs (Groq). Compare keyword search and vector search, choose an approach fitting the budget. | 13/10/2026 | 13/10/2026 | Groq Docs |
-| 4 | Weigh the EC2 + RDS + load balancer option against the serverless option, choose serverless due to low cost and low operational overhead. List services to use and reasons for choosing each service. | 14/10/2026 | 14/10/2026 | AWS Docs: Well-Architected Framework |
-| 5 | Draw architecture diagram and step-by-step data flow. Write the Executive Summary and Problem Statement sections of the Proposal. | 15/10/2026 | 15/10/2026 | drawio.com |
-| 6 | Write Technical Implementation, Timeline, Budget, Risks, and Expected Outcomes sections. Send draft to mentor and teammates for feedback. | 16/10/2026 | 16/10/2026 |  |
+### Tasks to be carried out this week:
 
-### Achieved results of Week 5:
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | ---- | ---------- | --------------- | ------------------ |
+| 02 | - Team meeting to settle the idea: a chatbot for looking up Decree 13/2023/ND-CP, aimed at small businesses and people in charge of data. <br> - Define the scope: answer only within the selected articles and do not replace legal advice. <br> - List functional and non-functional requirements such as low cost, fast responses, and safety. | 12/10/2026 | 12/10/2026 | https://hcm-rules.awsfcaj.com/ |
+| 03 | - Learn RAG: the retrieve-then-generate steps and the risk of the model “inventing” legal articles. <br> - Compare LLM options (Bedrock and Groq) on price, latency, and free quota. <br> - Weigh keyword retrieval against vector search and choose keywords because the data is small and no extra paid service is needed. | 13/10/2026 | 13/10/2026 | Groq Docs (console and API) |
+| 04 | - Put two architectures side by side: EC2 + RDS + ALB and serverless (API Gateway, Lambda, DynamoDB); build a comparison table for cost, operations, scalability, and maintenance effort. <br> - Choose serverless and write the reason for each service. | 14/10/2026 | 14/10/2026 | AWS Well-Architected Framework |
+| 05 | - Draw the architecture diagram and number the data flow from the user's question to the answer. <br> - Write the Executive Summary and Problem Statement of the Proposal. | 15/10/2026 | 15/10/2026 | https://hcm-rules.awsfcaj.com/ |
+| 06 | - Write the Technical Implementation, Timeline, Budget, Risks, and Expected Outcomes sections. <br> - Send the draft to mentors and teammates and note the feedback to address. | 16/10/2026 | 16/10/2026 | https://hcm-rules.awsfcaj.com/ |
 
-- Finalized the topic and scope of the project.
-- Decided to use keyword-based RAG combined with Groq as the LLM provider.
-- Understood why serverless architecture is more suitable than the EC2 + RDS model for this project.
-- Completed the architecture diagram, data flow, and first Proposal draft.
+
+### Week 5 Achievements:
+
+- Settle on the Decree 13/2023 chatbot topic with its scope and target users.
+- Choose keyword-based RAG with Groq as the LLM, with comparisons against other options.
+- Build a comparison table of EC2 + RDS + ALB versus serverless and explain why serverless was chosen.
+- Complete the architecture diagram, data flow, and first Proposal draft.

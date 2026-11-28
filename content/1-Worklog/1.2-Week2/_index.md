@@ -7,27 +7,30 @@ pre: " <b> 1.2 </b> "
 ---
 ### Week 2 Objectives:
 
-- Understand AWS IAM and apply the principle of least privilege.
-- Grasp the basics of Amazon EC2 and practice creating, connecting to, and safely terminating instances.
-- Get familiar with Amazon S3 and basic storage features.
-- Attend the talkshow and draw lessons to apply to the team's chatbot project.
+- Understand the AWS IAM permission model and apply the least-privilege principle for each type of user.
+- Launch, connect to, and terminate an EC2 instance within the Free Tier limits.
+- Get hands-on with Amazon S3: buckets, objects, and versioning.
+- Build the habit of cleaning up resources after each lab and checking costs.
+- Attend the talkshow and collect ideas for the team's chatbot topic.
 
-### Tasks to be implemented this week:
 
-| Day | Task | Start Date | Completion Date | Reference Source |
-| --- | --------- | ------------ | --------------- | -------------- |
-| 2 | Learn IAM: users, groups, roles, policies, and the least privilege principle. Review security recommendations for the root account. | 21/09/2026 | 21/09/2026 | AWS Docs: IAM |
-| 3 | Create an IAM user and group, attach a managed policy, then check permissions for each account. Try writing a custom JSON policy and verify Allow/Deny results. | 22/09/2026 | 22/09/2026 | AWS Docs: IAM |
-| 4 | Learn about IAM Role, temporary credentials, and how to manage Access Keys safely when using the CLI. Enable MFA for the IAM user and try logging in again. | 23/09/2026 | 23/09/2026 | AWS Docs: IAM |
-| 5 | Learn EC2: instance type, AMI, key pair, security group, and EBS. Create a Free Tier instance, connect via SSH, create an EBS snapshot, then terminate to avoid charges. | 24/09/2026 | 24/09/2026 | AWS Docs: EC2 |
-| 6 | Create an S3 bucket, upload a file, enable versioning, and review Block Public Access. Check Free Tier and Budget alerts, clean up all resources from the week. | 25/09/2026 | 25/09/2026 | AWS Docs: S3 |
-| 7 | Attend the talkshow "The Thinking Behind Building The Bot" (09:00, 26th floor, Bitexco Tower, HCMC). Note key points on how to think about and design a bot to apply to the project. | 26/09/2026 | 26/09/2026 | Event: Talkshow "The Thinking Behind Building The Bot" |
+### Tasks to be carried out this week:
 
-### Achieved results of Week 2:
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | ---- | ---------- | --------------- | ------------------ |
+| 02 | - Read the IAM documentation and distinguish users, groups, roles, and policies, and how AWS evaluates an access request (Allow/Deny). <br> - Review the security recommendations for the root account: enable MFA and avoid using root for daily work. <br> - Note the difference between AWS managed policies and customer managed policies. | 21/09/2026 | 21/09/2026 | AWS Docs: IAM User Guide |
+| 03 | - Create a test group and user, attach a policy that only allows viewing S3, then sign in as that user to check which actions are blocked. <br> - Write a custom JSON policy limited to specific resources and verify it with the IAM Policy Simulator before applying it. <br> - Enable MFA for the test user. | 22/09/2026 | 22/09/2026 | AWS Docs: IAM User Guide |
+| 04 | - Learn about IAM roles and temporary credentials, and compare them with long-term access keys. <br> - Configure an AWS CLI profile for an IAM user and run read-only commands (list buckets) to confirm permissions. <br> - Note key-handling rules: never commit keys to Git and rotate them regularly. | 23/09/2026 | 23/09/2026 | AWS Docs: IAM User Guide |
+| 05 | - Learn EC2 concepts: instance types, AMIs, key pairs, security groups, and EBS volumes. <br> - Launch a Free Tier instance, open SSH only to my own IP, and connect successfully. <br> - Create an EBS snapshot, then terminate the instance and delete the unused volume and key pair. | 24/09/2026 | 24/09/2026 | AWS Docs: EC2 User Guide |
+| 06 | - Create an S3 bucket, upload a file, enable versioning, and overwrite the file to view earlier versions. <br> - Check Block Public Access and read a sample bucket policy. <br> - Review Free Tier usage and the Budget alert, then review and delete all resources created this week. | 25/09/2026 | 25/09/2026 | AWS Docs: S3 User Guide |
+| 07 | - Attend the talkshow “The Thinking Behind Building The Bot” (09:00, 26th Floor, Bitexco Tower, Ho Chi Minh City). <br> - Note how the speakers define the problem and the limits of a bot before choosing technology, and compare it with the team's chatbot idea. | 26/09/2026 | 26/09/2026 | Event: Talkshow “The Thinking Behind Building The Bot” |
 
-- Understood the roles of IAM users, groups, roles, policies, and applied least privilege.
-- Wrote and tested a custom JSON policy, enabled MFA for the account.
-- Created, connected to, and terminated EC2 instances properly; knew how to use key pair, security group, EBS snapshot.
-- Got familiar with S3 bucket, object, and versioning.
-- Built the habit of cleaning up resources and tracking Free Tier after each practice session.
-- Attended the talkshow and noted ideas applicable to the team's chatbot.
+
+
+### Week 2 Achievements:
+
+- Understand how IAM grants permissions and can write and test policies with the Policy Simulator.
+- Protect the account with MFA and manage access keys properly when using the AWS CLI.
+- Launch, connect via SSH, snapshot, and terminate EC2 safely without leaving extra resources.
+- Create an S3 bucket, enable versioning, and understand how to restore earlier object versions.
+- Attend the talkshow and record ideas that can be applied to the team's chatbot.
