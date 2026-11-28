@@ -16,7 +16,7 @@ pre: " <b> 1.6 </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | ---- | ---------- | --------------- | ------------------ |
-| 02 | - Read the structure of Decree 13/2023 and mark the articles on personal data, sensitive data, consent, data subject rights, and violations. <br> - List priority articles for the chatbot, with each article's topic and the questions users commonly ask. | 19/10/2026 | 19/10/2026 | https://hcm-rules.awsfcaj.com/ |
+| 02 | - Read the structure of Decree 13/2023 and mark the articles on personal data, sensitive data, consent, data subject rights, and violations. <br> - List priority articles for the chatbot, with each article's topic and the questions users commonly ask. | 19/10/2026 | 19/10/2026 |  |
 | 03 | - Create a Groq account, get an API key, try models in the Playground, and assess latency and Vietnamese quality. <br> - Draft the first system prompt: role, answer in Vietnamese, cite article numbers, and include a disclaimer. | 20/10/2026 | 20/10/2026 | Groq Docs (console and API) |
 | 04 | - Add rules to use only the provided context and a standard refusal when there is no legal basis. <br> - Test with out-of-scope questions (tax, labor) and questions that try to push the bot outside the context, and record the results to adjust the prompt. | 21/10/2026 | 21/10/2026 | Groq Docs (console and API) |
 | 05 | - Design the LegalArticles table with id, law_name, article_number, content, and keywords, and think about choosing keywords that match naturally written questions. <br> - Decide how to assemble the prompt and limit the number of articles per call to control length and token cost. | 22/10/2026 | 22/10/2026 | AWS Docs: DynamoDB Developer Guide |

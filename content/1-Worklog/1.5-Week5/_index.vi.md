@@ -16,11 +16,11 @@ pre: " <b> 1.5 </b> "
 
 | Ngày | Công việc | Bắt đầu | Hoàn thành | Tài liệu tham khảo |
 | --- | --------- | ------- | ---------- | ------------------ |
-| 2 | - Họp nhóm chốt ý tưởng: chatbot tra cứu Nghị định 13/2023/NĐ-CP, đối tượng dùng là doanh nghiệp nhỏ và người phụ trách dữ liệu. <br> - Xác định phạm vi: chỉ trả lời trong các điều đã chọn và không thay thế tư vấn pháp lý. <br> - Liệt kê yêu cầu chức năng và phi chức năng như chi phí thấp, phản hồi nhanh, an toàn. | 12/10/2026 | 12/10/2026 | https://hcm-rules.awsfcaj.com/ |
+| 2 | - Họp nhóm chốt ý tưởng: chatbot tra cứu Nghị định 13/2023/NĐ-CP, đối tượng dùng là doanh nghiệp nhỏ và người phụ trách dữ liệu. <br> - Xác định phạm vi: chỉ trả lời trong các điều đã chọn và không thay thế tư vấn pháp lý. <br> - Liệt kê yêu cầu chức năng và phi chức năng như chi phí thấp, phản hồi nhanh, an toàn. | 12/10/2026 | 12/10/2026 |  |
 | 3 | - Tìm hiểu RAG: các bước truy xuất rồi sinh câu trả lời và rủi ro mô hình “bịa” điều luật. <br> - So sánh các lựa chọn LLM (Bedrock và Groq) về giá, độ trễ và hạn mức miễn phí. <br> - Cân nhắc truy xuất theo từ khóa và vector search, chọn từ khóa vì dữ liệu nhỏ và không cần thêm dịch vụ tốn phí. | 13/10/2026 | 13/10/2026 | Tài liệu Groq (console và API) |
 | 4 | - Đặt hai phương án kiến trúc cạnh nhau: EC2 + RDS + ALB và serverless (API Gateway, Lambda, DynamoDB); lập bảng so sánh chi phí, vận hành, khả năng mở rộng và công sức bảo trì. <br> - Chọn serverless và ghi lý do cho từng dịch vụ sẽ dùng. | 14/10/2026 | 14/10/2026 | AWS Well-Architected Framework |
-| 5 | - Vẽ sơ đồ kiến trúc và đánh số luồng dữ liệu từ lúc người dùng gửi câu hỏi đến khi nhận câu trả lời. <br> - Viết phần Executive Summary và Problem Statement của Proposal. | 15/10/2026 | 15/10/2026 | https://hcm-rules.awsfcaj.com/ |
-| 6 | - Viết các phần Technical Implementation, Timeline, Budget, Risks và Expected Outcomes. <br> - Gửi bản nháp cho mentor và bạn trong nhóm xem, ghi lại các góp ý cần chỉnh. | 16/10/2026 | 16/10/2026 | https://hcm-rules.awsfcaj.com/ |
+| 5 | - Vẽ sơ đồ kiến trúc và đánh số luồng dữ liệu từ lúc người dùng gửi câu hỏi đến khi nhận câu trả lời. <br> - Viết phần Executive Summary và Problem Statement của Proposal. | 15/10/2026 | 15/10/2026 | draw.io |
+| 6 | - Viết các phần Technical Implementation, Timeline, Budget, Risks và Expected Outcomes. <br> - Gửi bản nháp cho mentor và bạn trong nhóm xem, ghi lại các góp ý cần chỉnh. | 16/10/2026 | 16/10/2026 |  |
 
 
 ### Kết quả đạt được tuần 5:

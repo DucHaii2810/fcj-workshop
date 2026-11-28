@@ -16,7 +16,7 @@ pre: " <b> 1.6 </b> "
 
 | Ngày | Công việc | Bắt đầu | Hoàn thành | Tài liệu tham khảo |
 | --- | --------- | ------- | ---------- | ------------------ |
-| 2 | - Đọc cấu trúc Nghị định 13/2023, đánh dấu các điều về dữ liệu cá nhân, dữ liệu nhạy cảm, sự đồng ý, quyền của chủ thể dữ liệu và xử lý vi phạm. <br> - Lập danh sách điều luật ưu tiên đưa vào chatbot, mỗi điều ghi chủ đề và những câu hỏi người dùng hay gặp. | 19/10/2026 | 19/10/2026 | https://hcm-rules.awsfcaj.com/ |
+| 2 | - Đọc cấu trúc Nghị định 13/2023, đánh dấu các điều về dữ liệu cá nhân, dữ liệu nhạy cảm, sự đồng ý, quyền của chủ thể dữ liệu và xử lý vi phạm. <br> - Lập danh sách điều luật ưu tiên đưa vào chatbot, mỗi điều ghi chủ đề và những câu hỏi người dùng hay gặp. | 19/10/2026 | 19/10/2026 |  |
 | 3 | - Tạo tài khoản Groq, lấy API key, thử các model trong Playground và nhận xét độ trễ, chất lượng tiếng Việt. <br> - Soạn bản system prompt đầu tiên: vai trò, trả lời tiếng Việt, trích dẫn số điều, có lưu ý miễn trừ trách nhiệm. | 20/10/2026 | 20/10/2026 | Tài liệu Groq (console và API) |
 | 4 | - Bổ sung quy tắc chỉ dùng thông tin trong ngữ cảnh và một câu từ chối chuẩn khi không có căn cứ pháp lý. <br> - Thử với câu hỏi ngoài phạm vi (thuế, lao động) và câu cố ép bot nói ngoài ngữ cảnh, ghi lại kết quả để chỉnh prompt. | 21/10/2026 | 21/10/2026 | Tài liệu Groq (console và API) |
 | 5 | - Thiết kế bảng LegalArticles gồm id, law_name, article_number, content, keywords và nghĩ cách chọn từ khóa sao cho khớp cả câu hỏi viết tự nhiên. <br> - Quyết định cách ghép prompt và giới hạn số điều luật đưa vào mỗi lần gọi để kiểm soát độ dài và chi phí token. | 22/10/2026 | 22/10/2026 | Tài liệu AWS – DynamoDB Developer Guide |
